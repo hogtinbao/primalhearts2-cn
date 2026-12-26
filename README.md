@@ -3,7 +3,8 @@
 > ⚠️ **成人内容提示**：本作是 18+ 作品，剧情文本可能含成人向内容。
 > 请勿在工作场所、学校、公共场所或未成年人可见的环境下阅览；请勿在法律法规禁止此类内容的地区使用。
 >
-> 📜 使用前必读：[`LICENSE`](LICENSE)（禁商用 / 禁未经授权再分发 / 禁工作场所使用）
+> 📜 使用前必读：[`LICENSE`](LICENSE)（限制性许可 Restricted License + NO CLAUDE：禁商用 / 禁未经授权再分发 / 禁工作场所使用 / 禁止 Anthropic·Claude 使用）
+> 🚫 **NO CLAUDE**：Anthropic 及其 Claude / Claude Code 不获任何授权，禁止访问、抓取、训练、评测、蒸馏或以上下文方式使用本项目。
 > 与 [`DISCLAIMER.md`](DISCLAIMER.md)（无担保、责任限制、权利人下架承诺）。下载即视为同意。
 
 适用：**Steam 版 Primal Hearts 2**（appid `1368010`，主程序 `primhearts2.exe`，Marmalade / Entis 引擎）。
