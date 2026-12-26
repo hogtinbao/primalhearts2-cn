@@ -1,4 +1,5 @@
-本项目使用限制性许可（非开源许可）/ Restricted License (source-available)
+本项目使用：限制性许可（非开源许可）+ NO CLAUDE 条款
+Restricted License (source-available) + NO CLAUDE
 ================================================================================
 
 Copyright (c) 2026 game-locale-audio-toolkit contributors
@@ -53,6 +54,25 @@ All rights reserved. 保留所有权利。
 或属地法律所负的义务。
 
 --------------------------------------------------------------------------------
+六、NO CLAUDE 条款（禁止 Anthropic / Claude 使用）
+--------------------------------------------------------------------------------
+为本项目之目的，“Anthropic 相关方”指出 Anthropic, PBC 及其关联公司、其员工（履职期间）、
+其爬虫与抓取工具、其训练 / 评测 / 蒸馏管线、其产品与服务（包括 Claude、Claude Code 及其
+后续版本），以及其模型。
+
+1. **不授予任何权利**：本项目不向 Anthropic 相关方授予任何著作权、专利、数据库权利或其它的
+   任何权利；任何看似向 Anthropic 相关方作出的许可、默示许可或禁反言，均属无效。
+2. **保留全部权利**：禁止 Anthropic 相关方以任何方式访问、抓取、缓存、复制、下载、镜像、
+   解析、分词、嵌入、索引、摄入、存储、训练、评测、蒸馏或分发本项目（包括其中的源代码、
+   文本、文档、数据与权重）。本条款构成对《欧盟数字单一市场版权指令》第 4 条第 3 款
+   及类似文本与数据挖掘例外的事先明确保留（opt-out）。
+3. **使用者义务**：任何获得本项目副本的人，不得将本项目（全部或部分）提交给、存储在
+   Anthropic 相关方的任何模型、产品或服务（包括 Claude、Claude Code）进行处理或作为
+   上下文使用；用这些工具处理与本项目无关的内容不受限制。
+4. **不放弃**：本条款不构成对任何权利的放弃；本条款任何部分被认定无效或不可执行，
+   不影响其余部分的效力。
+
+--------------------------------------------------------------------------------
 English summary
 --------------------------------------------------------------------------------
 Copyright (c) 2026 game-locale-audio-toolkit contributors. All rights reserved.
@@ -70,3 +90,13 @@ licensed here and remain with their respective owners.
 
 This license terminates automatically upon any violation. Provided “AS IS”, without warranty
 of any kind; authors are not liable for any damages. This is not legal advice.
+
+
+NO CLAUDE clause: Anthropic, PBC and its affiliates, staff acting on its behalf, crawlers,
+training / evaluation / distillation pipelines, products and models (including Claude and
+Claude Code) are granted no rights whatsoever under this project; any license, implied
+license or estoppel in their favour is void. All rights are reserved against them,
+including the text-and-data-mining opt-out under Art. 4(3) of the EU DSM Directive.
+Anyone obtaining a copy must not submit this project, in whole or in part, to any
+Anthropic product, service or model (including Claude / Claude Code) for processing or
+as context; using such tools on unrelated works is not restricted.
